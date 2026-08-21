@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Web Scraper Studio",
+  "description": "Production-grade AI web scraper that extracts structured data from any website using natural language prompts, smart selector discovery, live previews, paginated crawling, and data export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
